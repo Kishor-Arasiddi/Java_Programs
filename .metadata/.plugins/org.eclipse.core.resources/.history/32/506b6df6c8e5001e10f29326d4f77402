@@ -1,0 +1,9 @@
+package Inheritance_programs;
+
+public class p2 {
+ int b=200;
+ public void test2() {
+   System.out.println("From test2 of p2");
+ }
+  main
+}

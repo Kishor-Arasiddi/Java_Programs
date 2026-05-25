@@ -1,0 +1,15 @@
+package Inheritance_programs;
+
+public class p2 extends p1 {
+ int b=200;
+ public void test2() {
+   System.out.println("From test2 of p2");
+ }
+ public static void main(String[] args) {
+	p2 ob=new p2();
+	System.out.println(ob.a);
+	p2.test1();
+	System.out.println(ob.b);
+	p2.test2();
+ }
+}

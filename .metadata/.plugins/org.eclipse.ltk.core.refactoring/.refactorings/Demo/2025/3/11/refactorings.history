@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;interview_programs.SumOfArray&apos; to &apos;CountSumOfArray&apos;&#x0D;&#x0A;- Original project: &apos;Demo&apos;&#x0D;&#x0A;- Original element: &apos;interview_programs.SumOfArray&apos;&#x0D;&#x0A;- Renamed element: &apos;interview_programs.CountSumOfArray&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;SumOfArray&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;interview_programs{SumOfArray.java[SumOfArray" matchStrategy="1" name="CountSumOfArray" qualified="false" references="true" similarDeclarations="false" stamp="1742021669541" textual="false" version="1.0"/>
+</session>

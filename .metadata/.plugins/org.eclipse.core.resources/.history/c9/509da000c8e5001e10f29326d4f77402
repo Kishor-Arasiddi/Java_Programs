@@ -1,0 +1,11 @@
+package Inheritance_programs;
+
+public class p1 {
+	int a;
+	public void test1() {
+		Object yso;
+		yso
+	}
+	
+
+}
